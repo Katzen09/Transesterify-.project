@@ -1,0 +1,8 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796283220
+main.tscn::PackedScene::6565694199212300456::1796283201::0::1::::<><><>0<>0<><>::res://scripts/main_realistic.gd
+::res://scripts/::1796281872
+items.gd::GDScript::4903245929095595894::1796281421::0::1::::<>RefCounted<><>0<>0<><>::
+lab_realistic.gd::GDScript::201453932828023957::1796281421::0::1::::<>RefCounted<><>0<>0<><>::
+main_realistic.gd::GDScript::224711252799154207::1796281872::0::1::::<>Node3D<><>0<>0<><>::
+player.gd::GDScript::910921909872630932::1796281421::0::1::::<>CharacterBody3D<><>0<>0<><>::
